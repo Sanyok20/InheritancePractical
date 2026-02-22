@@ -14,7 +14,6 @@ public:
     Student(string n, string s, int a, string f_n, double a_m) : name(n), surname(s), age(a), name_of_the_faculty(f_n), average_mark(a_m) {};
     void Print()const
     {
-        cout << "-----Information about student-----" << endl;
         cout << "Name : " << name << endl;
         cout << "Surname : " << surname << endl;
         cout << "Age : " << age << endl;
@@ -37,6 +36,7 @@ public:
     }
     void Print()const
     {
+        cout << "-----Information about aspirant-----" << endl;
         Student::Print();
         cout << "Work : " << work << endl;
         cout << "Pages : " << pages << endl;
@@ -46,6 +46,7 @@ public:
 int main()
 {
     Student st("Kyryl", "Lytvynchuk", 21, "Building", 3.89);
+    cout << "-----Information about student-----" << endl;
     st.Print();
 
     Aspirant a("Kyryl", "Lytvynchuk", 21, "Building", 3.89, "New side of building in our life", 11);
